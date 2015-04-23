@@ -1,5 +1,3 @@
-Welcome to the conda wiki!
+marqh's conda wiki
 
-Pages:
-
-- [Configuration](wiki/config)
+PlanningSystemPackaging
