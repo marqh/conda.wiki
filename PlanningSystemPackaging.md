@@ -19,7 +19,6 @@ There is a Conda mailing list thread for discussion of this work:
 
 1. Installation location
 1. Package name prefix
-1. Packager
 
 # Constraints
 
