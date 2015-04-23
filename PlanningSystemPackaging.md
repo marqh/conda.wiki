@@ -8,7 +8,7 @@
 
 # Discussion
 
-There is a googel group thread for this discussion:
+There is a Conda mailing list thread for discussion of this work:
 
 
 # User Interface design
