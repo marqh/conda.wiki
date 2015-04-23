@@ -14,3 +14,14 @@ There is a Conda mailing list thread for discussion of this work:
 # User Interface design
 
 # Customisation and Templating
+
+### Customisations
+
+1. Installation location
+1. Package name prefix
+1. Packager
+
+# Constraints
+
+1. A system package is uniquely identified by its name, version and release.  Once a system package is built and accessible, it should not be rebuilt, as the new one is indistinguishable from the old from the perspective of a package manager.
+1. Care is required that installation location and package name prefix and maintained together by the user.
