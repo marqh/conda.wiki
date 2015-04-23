@@ -9,7 +9,7 @@
 # Discussion
 
 There is a Conda mailing list thread for discussion of this work:
-
+https://groups.google.com/a/continuum.io/forum/#!topic/conda/KD6lc2JzZo0
 
 # User Interface design
 
